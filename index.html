@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Одна фотография</title>
+  <style>
+    /* Стиль чтобы картинка занимала весь экран и была центрирована */
+    html,body{height:100%;margin:0}
+    .wrap{
+      min-height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#000;
+    }
+    img{
+      max-width:100%;
+      max-height:100%;
+      object-fit:contain; /* чтобы сохранить пропорции */
+      box-shadow:0 8px 30px rgba(0,0,0,0.6);
+      border-radius:8px;
+    }
+    /* Небольшой подписи внизу (опционально) */
+    .caption{
+      position:fixed;
+      bottom:12px;
+      left:50%;
+      transform:translateX(-50%);
+      font-family:system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      color:rgba(255,255,255,0.85);
+      font-size:14px;
+      background:rgba(0,0,0,0.35);
+      padding:6px 10px;
+      border-radius:999px;
+      backdrop-filter:blur(4px);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Замените src на свой файл или URL. По умолчанию смотрит на photo.jpg рядом с html-файлом -->
+    <img src="photo.jpg" alt="Единственное фото на странице">
+  </div>
+  <div class="caption">Единственное фото — замените <code>photo.jpg</code> на своё</div>
+</body>
+</html>
